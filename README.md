@@ -112,6 +112,28 @@ The application allows users to:
 
 ---
 
+
+
+# 💼 Employee Salary Prediction Web Application
+
+## 🌐 Live Demo
+
+**Live Website:** https://salary-prediction-krcn.onrender.com
+
+---
+
+## 📌 Project Overview
+
+Employee Salary Prediction is a web-based application developed using Python and Flask...
+
+
+## 🔗 Links
+
+- 🌐 Live Demo: https://salary-prediction-krcn.onrender.com
+- 💻 GitHub Repository: https://github.com/Ramya03030/salary-prediction
+
+
+
 ## 🔮 Future Enhancements
 
 - Machine Learning model using Linear Regression
